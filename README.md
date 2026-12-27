@@ -11,7 +11,7 @@ debugging, and version control workflows.
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** Computer Science and Engineering / First Year
 - **Academic Year:** 2026-2027
-- GitHub:
+- GitHub:Editing PPS-SELF-LEARNING-/README.md at main · priyashitalpatil8130-dot/PPS-SELF-LEARNING- https://share.google/XiWnpKK9IQOu1fJ5c
 ## 📁Repository Structure
 - `assignment1.c` - AI Coding Tutor & Error Debugging
 - `assignment2.c` - Basic File I/O (Write & Read)
