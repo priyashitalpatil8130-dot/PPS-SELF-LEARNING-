@@ -9,7 +9,7 @@ debugging, and version control workflows.
 - **Student Name:** Priya Shital Patil 
 - **Roll Number / PRN:** 09
 - **Course Name:** Programming Through Problem Solving (PPS)
-- **Branch / Department:** [e.g., Computer Science and Engineering / First Year]
+- **Branch / Department:** Computer Science and Engineering / First Year
 - **Academic Year:** 2026-2027
 - GitHub:
 ## 📁Repository Structure
