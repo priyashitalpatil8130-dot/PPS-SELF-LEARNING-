@@ -13,6 +13,8 @@ debugging, and version control workflows.
 - **Academic Year:** 2026-2027
 - GitHub:Editing PPS-SELF-LEARNING-/README.md at main · priyashitalpatil8130-dot/PPS-SELF-LEARNING- https://share.google/XiWnpKK9IQOu1fJ5c
 ## 📁Repository Structure
-- `assignment1.c` - AI Coding Tutor & Error Debugging
-- `assignment2.c` - Basic File I/O (Write & Read)
+- `assignment1_a.c` - Syntax error fix (missing ; and &)
+- `assignment1_b.c` - Logical error fix(= vs >=)
+- `assignment1_c.c`-Infinite loop fix (count++ count--)
 - `assignment3.c` - Multiple Student Records Handling via Loops
+`assignment5.c`-AI-commented version of Assignment 3
