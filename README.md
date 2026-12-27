@@ -11,7 +11,7 @@ debugging, and version control workflows.
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** Computer Science and Engineering / First Year
 - **Academic Year:** 2026-2027
-- GitHub:
+- GitHub:https://github.com/priyashitalpatil8130-dot/PPS-SELF-LEARNING-
 - `assignment1_a.c` - Syntax error fix (missing ; and &)
 - `assignment1_b.c` - Logical error fix(= vs >=)
 - `assignment1_c.c`-Infinite loop fix (count++ count--)
