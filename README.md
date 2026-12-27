@@ -16,5 +16,5 @@ debugging, and version control workflows.
 - `assignment1_a.c` - Syntax error fix (missing ; and &)
 - `assignment1_b.c` - Logical error fix(= vs >=)
 - `assignment1_c.c`-Infinite loop fix (count++ count--)
-- `assignment3.c` - Multiple Student Records Handling via Loops
--`assignment5.c`-AI-commented version of Assignment 3
+- `assignment3.c` - Multiple Student Records Handling via Loops.                               
+- `assignment5.c`-AI-commented version of Assignment 3
