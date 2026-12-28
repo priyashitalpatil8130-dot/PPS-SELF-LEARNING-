@@ -12,9 +12,25 @@ debugging, and version control workflows.
 - **Branch / Department:** Computer Science and Engineering / First Year
 - **Academic Year:** 2026-2027
 - GitHub:https://github.com/priyashitalpatil8130-dot/PPS-SELF-LEARNING-
-- `assignment1_a.c` - Syntax error fix (missing ; and &)
-- `assignment1_b.c` - Logical error fix(= vs >=)
-- `assignment1_c.c`-Infinite loop fix (count++ count--)
-- `assignment2.c`-Basic File I/O (Write & Read)
-- `assignment3.c` - Multiple Student Records Handling via Loops.                               
-- `assignment5.c`-AI-commented version of Assignment 3
+📁 Repository Structure
+
+- "assignment1_a.c" - Syntax Error Debugging
+- "assignment1_b.c" - Logical Error Debugging
+- "assignment1_c.c" - Infinite Loop Debugging
+- "Assignment 2.c" - Basic File Handling (Write and Read)
+- "Assignment 3.c" - Multiple Student Records Using Loops
+- "Assignment 5.c" - AI Code Documentation and Comments
+
+🎯 Learning Outcomes
+
+- Understanding C programming concepts.
+- Identifying and correcting programming errors using AI.
+- Learning file handling operations in C.
+- Working with loops and multiple student records.
+- Understanding GitHub repository and version control.
+
+🙏 Acknowledgement
+
+I sincerely thank my PPS faculty for providing this self-learning activity and helping me improve my programming skills.
+
+Thank You!
