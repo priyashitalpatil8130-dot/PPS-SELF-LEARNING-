@@ -21,6 +21,10 @@ debugging, and version control workflows.
 - "Assignment 3.c" - Multiple Student Records Using Loops
 - "Assignment 5.c" - AI Code Documentation and Comments
 
+◀️*How to Run* 
+gcc assignment2.c -o assignment2
+./assignment2
+
 🎯 Learning Outcomes
 
 - Understanding C programming concepts.
