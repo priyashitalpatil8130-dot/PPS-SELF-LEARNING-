@@ -14,12 +14,12 @@ debugging, and version control workflows.
 - GitHub:https://github.com/priyashitalpatil8130-dot/PPS-SELF-LEARNING-
 
 📁 Repository Structure
-- "assignment1_a.c" - Syntax Error Debugging
-- "assignment1_b.c" - Logical Error Debugging
-- "assignment1_c.c" - Infinite Loop Debugging
-- "Assignment 2.c" - Basic File Handling (Write and Read)
-- "Assignment 3.c" - Multiple Student Records Using Loops
-- "Assignment 5.c" - AI Code Documentation and Comments
+- `assignment1_a.c` - Syntax Error Debugging
+- `assignment1_b.c` - Logical Error Debugging
+- `assignment1_c.c` - Infinite Loop Debugging
+- `Assignment 2.c` - Basic File Handling (Write and Read)
+- `Assignment 3.c` - Multiple Student Records Using Loops
+- `Assignment 5.c` - AI Code Documentation and Comments
 
 ◀️*How to Run*                                    
 gcc assignment2.c -o assignment2
