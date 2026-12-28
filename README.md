@@ -12,8 +12,8 @@ debugging, and version control workflows.
 - **Branch / Department:** Computer Science and Engineering / First Year
 - **Academic Year:** 2026-2027
 - GitHub:https://github.com/priyashitalpatil8130-dot/PPS-SELF-LEARNING-
-📁 Repository Structure
 
+📁 Repository Structure
 - "assignment1_a.c" - Syntax Error Debugging
 - "assignment1_b.c" - Logical Error Debugging
 - "assignment1_c.c" - Infinite Loop Debugging
